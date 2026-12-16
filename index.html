@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/app.js"></script>
+</head>
+<body>
+    <header class="header">
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
+            ☰
+        </button>
+        <h1 class="title">School Management System</h1>
+    </header>
+
+    <nav id="nav" class="sidebar" aria-label="Main navigation">
+        <ul class="nav-list">
+            <li><button class="nav-item" data-module="dashboard">Dashboard</button></li>
+            <li><button class="nav-item" data-module="students">Students</button></li>
+            <li><button class="nav-item" data-module="parents">Parents</button></li>
+            <li><button class="nav-item" data-module="admissions">Admissions</button></li>
+            <li><button class="nav-item" data-module="classes">Classes & Sections</button></li>
+            <li><button class="nav-item" data-module="subjects">Subjects</button></li>
+            <li><button class="nav-item" data-module="teachers">Teachers</button></li>
+            <li><button class="nav-item" data-module="timetable">Timetable</button></li>
+            <li><button class="nav-item" data-module="student-attendance">Student Attendance</button></li>
+            <li><button class="nav-item" data-module="staff-attendance">Staff Attendance</button></li>
+            <li><button class="nav-item" data-module="homework">Homework</button></li>
+            <li><button class="nav-item" data-module="exams">Exams</button></li>
+            <li><button class="nav-item" data-module="results">Marks & Results</button></li>
+            <li><button class="nav-item" data-module="fees-structures">Fee Structures</button></li>
+            <li><button class="nav-item" data-module="fee-challans">Fee Challans</button></li>
+            <li><button class="nav-item" data-module="fee-payments">Fee Payments</button></li>
+            <li><button class="nav-item" data-module="scholarships">Scholarships</button></li>
+            <li><button class="nav-item" data-module="library">Library Books</button></li>
+            <li><button class="nav-item" data-module="transport">Transport Routes</button></li>
+        </ul>
+    </nav>
+
+    <main id="main" class="content" tabindex="-1">
+        <!-- Module content will be injected here -->
+    </main>
+</body>
+</html>

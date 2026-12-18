@@ -33,8 +33,6 @@
         "fee-payments": `<div class="module-card"><h2>Fee Payments</h2><p>Record payments.</p></div>`,
         scholarships: `<div class="module-card"><h2>Scholarships</h2><p>Manage discounts.</p></div>`,
         library: `<div class="module-card"><h2>Library Books</h2><p>Catalog library inventory.</p></div>`,
-    };
-})();
         transport: `<div class="module-card"><h2>Transport Routes</h2><p>Define bus routes.</p></div>`
     };
 
@@ -45,7 +43,7 @@
         main.focus();
         localStorage.setItem('lastModule', name);
         // Highlight active nav
-        navItems.forEach(item => item.classList.toggle('active', item.dataset.module===name));
+        navItems.forEach(item => item.classList.toggle('active', item.dataset.module === name));
     };
 
     // Nav click handling

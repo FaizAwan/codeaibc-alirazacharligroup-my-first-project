@@ -5,11 +5,13 @@
     const navItems = document.querySelectorAll('.nav-item');
 
     // Mobile menu toggle
-    toggleBtn.addEventListener('click', () => {
-        const expanded = toggleBtn.getAttribute('aria-expanded') === 'true' || false;
-        toggleBtn.setAttribute('aria-expanded', !expanded);
-        nav.classList.toggle('open');
-    });
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            const expanded = toggleBtn.getAttribute('aria-expanded') === 'true' || false;
+            toggleBtn.setAttribute('aria-expanded', !expanded);
+            nav.classList.toggle('open');
+        });
+    }
 
     // Simple module templates
     const modules = {
@@ -31,6 +33,8 @@
         "fee-payments": `<div class="module-card"><h2>Fee Payments</h2><p>Record payments.</p></div>`,
         scholarships: `<div class="module-card"><h2>Scholarships</h2><p>Manage discounts.</p></div>`,
         library: `<div class="module-card"><h2>Library Books</h2><p>Catalog library inventory.</p></div>`,
+    };
+})();
         transport: `<div class="module-card"><h2>Transport Routes</h2><p>Define bus routes.</p></div>`
     };
 
